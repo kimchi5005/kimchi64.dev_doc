@@ -1,0 +1,11 @@
+:root {
+	--sl-font: "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+	--sl-content-width: 52rem;
+	--sl-text-base: 1rem;
+	--sl-line-height: 1.8;
+}
+
+.sl-markdown-content { line-height: 1.9; letter-spacing: 0.025em; }
+.sl-markdown-content h1, .sl-markdown-content h2, .sl-markdown-content h3 { letter-spacing: 0.015em; }
+.sl-markdown-content img { border-radius: 0.75rem; }
+.hero { padding-block: clamp(2rem, 7vw, 5rem); }

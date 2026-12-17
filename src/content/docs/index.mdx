@@ -1,0 +1,34 @@
+---
+title: 技術ノート
+description: ゲーム・PC・ソフトウェアの手順を探すポータルです。
+template: splash
+hero:
+  tagline: ゲーム、PC、ソフトウェアの「困った」を解決する手順書。
+  actions:
+    - text: ゲームのガイド
+      link: ./games/
+      icon: right-arrow
+    - text: 管理者向けガイド
+      link: ./admin-guide/
+      variant: minimal
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components';
+
+## カテゴリから探す
+
+<CardGrid stagger>
+	<Card title="🎮 ゲーム" icon="puzzle" href="./games/">
+		Minecraft、Rust などの設定・攻略・サーバー運用ガイド。
+	</Card>
+	<Card title="🧰 ハードウェア" icon="laptop" href="./hardware/">
+		PC のメンテナンスやパーツ選び、トラブル対応。
+	</Card>
+	<Card title="💻 ソフトウェア" icon="seti:terminal" href="./software/">
+		Linux などのソフトウェア設定・使い方。
+	</Card>
+</CardGrid>
+
+## このサイトについて
+
+左のサイドバーからカテゴリを開くか、上部の検索からキーワードで記事を探せます。各記事には目次、パンくず、前後の記事へのリンクが表示されます。
