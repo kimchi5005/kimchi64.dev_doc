@@ -102,3 +102,5 @@ header.header { border-bottom: 1px solid var(--sl-color-hairline) !important; }
 .sidebar-pane { border-inline-end: 1px solid var(--sl-color-hairline) !important; }
 .sidebar-pane { width: 18.75rem !important; inset-inline-start: 0 !important; }
 .sidebar-content { width: auto !important; }
+.main-pane { flex: 1 1 auto !important; width: auto !important; min-width: 0; }
+.sl-container { max-width: var(--sl-content-width); margin-inline: auto; }
