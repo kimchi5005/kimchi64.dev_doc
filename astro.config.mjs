@@ -15,8 +15,7 @@ export default defineConfig({
 	markdown: { onBrokenMarkdownLink: 'error' },
 	redirects: {
 		'/hardware/': '/pc/',
-		'/hardware/pc-maintenance/': '/pc/pc-maintenance/',
-		'/admin-guide/': '/guide/admin-guide/',
+		'/admin-guide/': '/guide/',
 	},
 	integrations: [
 		starlight({
