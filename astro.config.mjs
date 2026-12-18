@@ -28,6 +28,30 @@ export default defineConfig({
 			pagination: false,
 			tableOfContents: { minHeadingLevel: 2, maxHeadingLevel: 3 },
 			customCss: ['./src/styles/custom.css'],
+			head: [
+				{
+					tag: 'script',
+					content: `
+						document.documentElement.classList.add('sidebars-hidden');
+						if (location.pathname === '/' || location.pathname.endsWith('/kimchi64.dev_doc/')) {
+							document.documentElement.classList.add('is-home');
+						}
+						addEventListener('DOMContentLoaded', () => {
+							const btn = document.createElement('button');
+							btn.id = 'sidebar-toggle';
+							btn.type = 'button';
+							btn.textContent = 'サイドバー';
+							btn.setAttribute('aria-pressed', 'false');
+							btn.addEventListener('click', () => {
+								const hidden = document.documentElement.classList.toggle('sidebars-hidden');
+								btn.setAttribute('aria-pressed', String(!hidden));
+							});
+							document.body.appendChild(btn);
+						});
+					`,
+				},
+			],
+			
 			social: [{ icon: 'github', label: 'GitHub', href: githubUrl }],
 			sidebar: [
 				{ label: 'はじめに', link: '/' },
