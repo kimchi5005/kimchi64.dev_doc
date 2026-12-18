@@ -25,6 +25,7 @@ export default defineConfig({
 			defaultLocale: 'root',
 			locales: { root: { label: '日本語', lang: 'ja' } },
 			lastUpdated: true,
+			pagination: false,
 			tableOfContents: { minHeadingLevel: 2, maxHeadingLevel: 3 },
 			customCss: ['./src/styles/custom.css'],
 			social: [{ icon: 'github', label: 'GitHub', href: githubUrl }],
