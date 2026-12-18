@@ -56,7 +56,7 @@ export default defineConfig({
 					`,
 				},
 			],
-						social: [{ icon: 'github', label: 'GitHub', href: githubUrl }],
+						social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/kimchi5005' }],
 			sidebar: [
 				{ label: 'はじめに', link: '/' },
 				{ label: 'Game', autogenerate: { directory: 'games' } },
