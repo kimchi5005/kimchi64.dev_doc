@@ -1,15 +1,15 @@
 ---
-title: 技術ノート
-description: ゲーム・PC・ソフトウェアの手順を探すポータルです。
+title: kimchi64.dev Docs
+description: ゲーム・インフラ・ガジェットなど、きむちの技術ノート。
 template: splash
 hero:
-  tagline: ゲーム、PC、ソフトウェアの「困った」を解決する手順書。
+  tagline: ゲーム、インフラ、ガジェット、PC。困ったときに開く、きむちのドキュメント。
   actions:
-    - text: ゲームのガイド
+    - text: Game から探す
       link: ./games/
       icon: right-arrow
-    - text: 管理者向けガイド
-      link: ./admin-guide/
+    - text: 管理者ガイド
+      link: ./guide/admin-guide/
       variant: minimal
 ---
 
@@ -17,18 +17,39 @@ import { Card, CardGrid } from '@astrojs/starlight/components';
 
 ## カテゴリから探す
 
-<CardGrid stagger>
-	<Card title="🎮 ゲーム" icon="puzzle" href="./games/">
-		Minecraft、Rust などの設定・攻略・サーバー運用ガイド。
+<CardGrid>
+	<Card title="Game" icon="open-book" href="./games/">
+		ゲームの設定・攻略・サーバー運用。
 	</Card>
-	<Card title="🧰 ハードウェア" icon="laptop" href="./hardware/">
-		PC のメンテナンスやパーツ選び、トラブル対応。
+	<Card title="Infra" icon="open-book" href="./infra/">
+		サーバー・ネットワーク・NAS の運用。
 	</Card>
-	<Card title="💻 ソフトウェア" icon="seti:terminal" href="./software/">
-		Linux などのソフトウェア設定・使い方。
+	<Card title="Gadget" icon="open-book" href="./gadget/">
+		スマホ・周辺機器・充電まわり。
+	</Card>
+	<Card title="PC" icon="open-book" href="./pc/">
+		自作PC・パーツ・メンテナンス。
+	</Card>
+	<Card title="Software" icon="open-book" href="./software/">
+		OS・アプリの設定ガイド。
+	</Card>
+	<Card title="Audio" icon="open-book" href="./audio/">
+		イヤホン・車内オーディオ・音響。
+	</Card>
+	<Card title="Car & Bike" icon="open-book" href="./car-bike/">
+		車とバイクの整備・カスタム。
+	</Card>
+	<Card title="Personal" icon="open-book" href="./personal/">
+		日々の記録と個人的なメモ。
+	</Card>
+	<Card title="Dev" icon="open-book" href="./dev/">
+		プログラミングとサイト制作。
+	</Card>
+	<Card title="Guide" icon="open-book" href="./guide/">
+		このサイトの使い方と管理。
 	</Card>
 </CardGrid>
 
 ## このサイトについて
 
-左のサイドバーからカテゴリを開くか、上部の検索からキーワードで記事を探せます。各記事には目次、パンくず、前後の記事へのリンクが表示されます。
+左のサイドバーからカテゴリを開くか、上部の検索からキーワードで記事を探せます。各カテゴリは「概要」から始まり、その下にゲーム名や機器名などのサブカテゴリが続きます。
