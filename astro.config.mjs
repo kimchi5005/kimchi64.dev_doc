@@ -52,11 +52,29 @@ export default defineConfig({
 								mk('toggle-right', '右サイドバー', 'hide-right', '<line x1="15" y1="4" x2="15" y2="20"/>'),
 							);
 							(document.querySelector('header.header') || document.body).appendChild(wrap);
+							const social = document.querySelector('.social-icons');
+							if (social) {
+								const mkLink = (href, label, inner) => {
+									const a = document.createElement('a');
+									a.href = href; a.target = '_blank'; a.rel = 'me noopener';
+									a.title = label; a.setAttribute('aria-label', label);
+									a.className = 'social-extra'; a.innerHTML = inner;
+									return a;
+								};
+								social.append(
+									mkLink('https://note.com/kimchi2059', 'note', '<span style="font-weight:700;font-size:0.8rem">note</span>'),
+									mkLink('https://www.flickr.com/people/204704831@N04/', 'Flickr', '<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><circle cx="8" cy="12" r="4"/><circle cx="16" cy="12" r="4" opacity="0.55"/></svg>'),
+								);
+							}
 						});
 					`,
 				},
 			],
-						social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/kimchi5005' }],
+						social: [
+					{ icon: 'github', label: 'GitHub', href: 'https://github.com/kimchi5005' },
+					{ icon: 'x.com', label: 'X', href: 'https://x.com/kimchidayo_' },
+					{ icon: 'youtube', label: 'YouTube', href: 'https://www.youtube.com/@%E3%81%8D%E3%82%80%E3%81%A1-w4t' },
+				],
 			sidebar: [
 				{ label: 'はじめに', link: '/' },
 				{ label: 'Game', autogenerate: { directory: 'games' } },
