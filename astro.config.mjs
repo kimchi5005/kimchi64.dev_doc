@@ -15,7 +15,8 @@ export default defineConfig({
 	markdown: { onBrokenMarkdownLink: 'error' },
 	redirects: {
 		'/hardware/': '/pc/',
-		'/admin-guide/': '/guide/',
+		'/admin-guide/': '/music/',
+		'/guide/': '/music/',
 	},
 	integrations: [
 		starlight({
@@ -39,7 +40,7 @@ export default defineConfig({
 				{ label: 'Car & Bike', autogenerate: { directory: 'car-bike' } },
 				{ label: 'Personal', autogenerate: { directory: 'personal' } },
 				{ label: 'Dev', autogenerate: { directory: 'dev' } },
-				{ label: 'Guide', autogenerate: { directory: 'guide' } },
+				{ label: 'Music', autogenerate: { directory: 'music' } },
 			],
 		}),
 	],
