@@ -74,8 +74,6 @@ html.is-home main h1 { display: none; }
 html.hide-left .sidebar-pane { transform: translateX(-100%); opacity: 0; pointer-events: none; }
 html.hide-left .main-frame { padding-inline-start: 0 !important; }
 html.hide-right .right-sidebar-container { width: 0 !important; opacity: 0; pointer-events: none; overflow: hidden; }
-html.hide-right .main-pane { margin-inline-end: auto; }
-.sl-container { margin-inline: auto; }
 #sidebar-toggles { display: contents; }
 .sidebar-toggle-btn {
 	position: fixed; top: 50%; z-index: 60;
