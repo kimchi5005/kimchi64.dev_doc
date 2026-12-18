@@ -87,16 +87,19 @@ html.hide-right .main-pane { margin-inline-end: auto; }
 }
 #toggle-left { left: 0; transform: translateY(-50%); border-left: none; border-radius: 0 0.5rem 0.5rem 0; }
 #toggle-right { right: 0; transform: translateY(-50%); border-right: none; border-radius: 0.5rem 0 0 0.5rem; }
-html:not(.hide-left) #toggle-left { left: var(--sl-sidebar-width, 18.75rem); }
-html:not(.hide-right) #toggle-right { right: var(--sl-sidebar-width, 18.75rem); }
+html:not(.hide-left) #toggle-left { left: 18.75rem; }
+html:not(.hide-right) #toggle-right { right: 18.75rem; }
 .sidebar-toggle-btn:hover { color: var(--sl-color-accent); background: var(--sl-color-gray-7); }
 html:not(.hide-left) #toggle-left, html:not(.hide-right) #toggle-right {
 	color: var(--sl-color-accent); background: var(--sl-color-accent-low);
 }
-.right-sidebar-container { flex: none !important; width: var(--sl-sidebar-width, 18.75rem) !important; transition: width 0.3s ease, opacity 0.3s ease; }
-.right-sidebar { position: fixed !important; right: 0; width: var(--sl-sidebar-width, 18.75rem) !important; }
+.right-sidebar-container { flex: none !important; width: 18.75rem !important; transition: width 0.3s ease, opacity 0.3s ease; }
+.right-sidebar { position: fixed !important; right: 0; width: 18.75rem !important; }
 html.hide-right .right-sidebar { transform: translateX(100%); }
 .right-sidebar { transition: transform 0.3s ease; }
 
 header.header { border-bottom: 1px solid var(--sl-color-hairline) !important; }
-.right-sidebar { border-inline-start: none !important; }
+.right-sidebar { border-inline-start: 1px solid var(--sl-color-hairline) !important; }
+
+.sidebar-pane { border-inline-end: 1px solid var(--sl-color-hairline) !important; }
+.right-sidebar-panel { border-inline-start: 1px solid var(--sl-color-hairline); }
