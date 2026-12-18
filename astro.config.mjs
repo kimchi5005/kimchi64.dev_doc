@@ -19,7 +19,7 @@ export default defineConfig({
 	},
 	integrations: [
 		starlight({
-			title: 'kimchi64.dev Docs',
+			title: 'kimchi Docs',
 			description: 'ゲーム、インフラ、ガジェット、PCのドキュメント。',
 			defaultLocale: 'root',
 			locales: { root: { label: '日本語', lang: 'ja' } },
