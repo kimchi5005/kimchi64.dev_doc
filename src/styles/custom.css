@@ -105,5 +105,5 @@ header.header { border-bottom: 1px solid var(--sl-color-hairline) !important; }
 .main-pane { flex: 1 1 auto !important; width: auto !important; min-width: 0; }
 .sl-container { max-width: var(--sl-content-width); margin-inline: auto; }
 
-.social-extra { display: inline-flex; align-items: center; color: var(--sl-color-gray-3); text-decoration: none; padding: 0.25rem; }
+.social-extra { display: inline-flex; align-items: center; color: var(--sl-color-accent); text-decoration: none; padding: 0.25rem; }
 .social-extra:hover { color: var(--sl-color-accent); }
