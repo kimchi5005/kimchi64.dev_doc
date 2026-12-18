@@ -32,27 +32,31 @@ export default defineConfig({
 				{
 					tag: 'script',
 					content: `
-						document.documentElement.classList.add('sidebars-hidden');
+						document.documentElement.classList.add('hide-left', 'hide-right');
 						if (location.pathname === '/' || location.pathname.endsWith('/kimchi64.dev_doc/')) {
 							document.documentElement.classList.add('is-home');
 						}
 						addEventListener('DOMContentLoaded', () => {
-							const btn = document.createElement('button');
-							btn.id = 'sidebar-toggle';
-							btn.type = 'button';
-							btn.textContent = 'サイドバー';
-							btn.setAttribute('aria-pressed', 'false');
-							btn.addEventListener('click', () => {
-								const hidden = document.documentElement.classList.toggle('sidebars-hidden');
-								btn.setAttribute('aria-pressed', String(!hidden));
-							});
-							document.body.appendChild(btn);
+							const mk = (id, label, cls, path) => {
+								const btn = document.createElement('button');
+								btn.id = id; btn.type = 'button'; btn.className = 'sidebar-toggle-btn';
+								btn.title = label; btn.setAttribute('aria-label', label);
+								btn.innerHTML = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/>' + path + '</svg>';
+								btn.addEventListener('click', () => document.documentElement.classList.toggle(cls));
+								return btn;
+							};
+							const wrap = document.createElement('div');
+							wrap.id = 'sidebar-toggles';
+							wrap.append(
+								mk('toggle-left', '左サイドバー', 'hide-left', '<line x1="9" y1="4" x2="9" y2="20"/>'),
+								mk('toggle-right', '右サイドバー', 'hide-right', '<line x1="15" y1="4" x2="15" y2="20"/>'),
+							);
+							(document.querySelector('header.header') || document.body).appendChild(wrap);
 						});
 					`,
 				},
 			],
-			
-			social: [{ icon: 'github', label: 'GitHub', href: githubUrl }],
+						social: [{ icon: 'github', label: 'GitHub', href: githubUrl }],
 			sidebar: [
 				{ label: 'はじめに', link: '/' },
 				{ label: 'Game', autogenerate: { directory: 'games' } },
