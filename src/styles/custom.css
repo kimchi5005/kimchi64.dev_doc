@@ -100,6 +100,5 @@ header.header { border-bottom: 1px solid var(--sl-color-hairline) !important; }
 .right-sidebar { border-inline-start: 1px solid var(--sl-color-hairline) !important; }
 
 .sidebar-pane { border-inline-end: 1px solid var(--sl-color-hairline) !important; }
-.right-sidebar-panel { border-inline-start: 1px solid var(--sl-color-hairline); }
 .sidebar-pane { width: 18.75rem !important; inset-inline-start: 0 !important; }
 .sidebar-content { width: auto !important; }
