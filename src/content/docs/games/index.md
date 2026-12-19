@@ -9,6 +9,7 @@ description: ゲームの設定・攻略・サーバー運用。
 ## ゲームのカテゴリ
 
 - [Rust](rust/) — PvPとPvE ゲーム内設定まで書きます
+- [deltarune](deltarune/) - deltaruneの攻略、考察、説明
 
 ## はじめに
 
