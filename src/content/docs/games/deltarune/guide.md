@@ -1,6 +1,6 @@
 ---
 title: DELTARUNE攻略
-description: deltaruneの攻略
+description: DELTARUNEの攻略
 ---
 通常ルートの裏ボス、100%クリアまでの道のりを書きます
 
