@@ -5,12 +5,10 @@ const repository = process.env.GITHUB_REPOSITORY ?? '';
 const [owner, repositoryName] = repository.split('/');
 const isUserOrOrgSite = repositoryName === `${owner}.github.io`;
 const githubUrl = owner && repositoryName ? `https://github.com/${owner}/${repositoryName}` : 'https://github.com';
-const base = process.env.GITHUB_ACTIONS === 'true' && !isUserOrOrgSite
-	? `/${repositoryName}/`
-	: '/';
+const base = '/';
 
 export default defineConfig({
-	site: owner ? `https://${owner}.github.io` : 'https://example.github.io',
+	site: 'https://kimchi64.dev',
 	base,
 	markdown: { onBrokenMarkdownLink: 'error' },
 	redirects: {
